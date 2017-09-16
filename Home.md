@@ -1,22 +1,22 @@
-# LAoO
+# 오이디프 해방군
 Liberation Army of Oydip
 
-# Common Info
-- [지도](Maps)
-- [몬스터 정보](Monster%20Info)
-- [종교](Religion)
-- [주문](Spells)
-- [세력](Factions)
+## 공통 정보
+- [지도](공통:지도)
+- [몬스터 정보](공통:몬스터_정보)
+- [종교](공통:종교)
+- [주문](공통:주문)
+- [세력](공통:세력)
 
-# Master Info
-- [Non-Player Character](Non-Player%20Character)
-- [전리품](Shop/Root.md)
-- [상점](Shop/Shop.md)
-- [클래스 단계 상승](Shop/Class.md)
+## 캐릭터 정보
+- [Non-Player Character](캐릭터:NPC)
+- [클래스 단계 상승](캐릭터:클래스_단계_상승)
 
-# Player Info
-- [Player Character](Player%20Character)
+## 아이템 정보
+- [전리품](아이템:전리품)
 
+## 건물 정보
+- [상점](상점)
 
-# History
-- [여행 기록](Travel%20History)
+## 기록
+- [여행 기록](기록:여행_기록)
