@@ -3,7 +3,7 @@
 
 **시작하려면 무엇이 필요합니까?**
 
-Roll20 API 용 스크립트는 **Javascript** 로 작성되었습니다 . 시작하려면 언어에 대한 기본적인 지식 만 필요하지만 Javascript에 대한 자세한 내용을 보려면이 Codecademy 과정을 참조하십시오.
+Roll20 API 용 스크립트는 **Javascript** 로 작성되었습니다 . 시작하려면 언어에 대한 기본적인 지식 만 필요하지만 Javascript에 대한 자세한 내용을 보려면이 [Codecademy](http://www.codecademy.com/tracks/javascript) 과정을 참조하십시오.
 
 
 어떻게 작동합니까?
