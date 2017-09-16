@@ -12,6 +12,8 @@ Liberation Army of Oydip
 - [Non-Player Character](./캐릭터:NPC)
 - [클래스 단계 상승](./캐릭터:클래스_단계_상승)
 
+### [Player Character](.캐릭터/플레이어_캐릭터)
+
 ## 아이템 정보
 - [전리품](./아이템:전리품)
 
